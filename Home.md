@@ -7,19 +7,15 @@
   <body>
     <header>
       <nav>
-        На главную
       </nav>
     </header>
     <main>
-      <article>
-        Взгляд упал на кота и покраснел.
-      </article>
-      <aside>
-        Здесь могла быть ваша реклама.
-      </aside>
-    </main>
-    <footer>
-      Подвал сайта
-    </footer>
+     <ul>
+      <li><a href="https://kubsu.ru/">Главная страница Кубгу</a></li>
+      <li><a href="https://kubsu.ru/">Главная страница Кубгу в протоколе https</a></li>
+      <li><a href="https://kubsu.ru/"><img src="https://funik.ru/wp- 
+      content/uploads/2018/10/17478da42271207e1d86.jpg" width="150" 
+        height="150" alt="Пример"></a></li>
+     </ul>
   </body>
 </html>
