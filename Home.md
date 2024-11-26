@@ -18,6 +18,8 @@
         height="150" alt="Пример"></a></li>
       <li><a href="https://clck.ru/3Epzi8">Внутренняя страница</a></li>
       <li><a href="https://clck.ru/3Epzki">Главная страница</a></li>
+      <li><p><a href="#top">Наверх</a></p></li>
      </ul>
+    <p><a name="top"></a></p>
   </body>
 </html>
