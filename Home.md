@@ -19,7 +19,7 @@
       <li><a href="https://clck.ru/3Epzi8">Внутренняя страница</a></li>
       <li><a href="https://clck.ru/3Epzki">Главная страница</a></li>
       <li><p><a href="#top">Наверх</a></p></li>
-      <li><a href="https://kubsu.ru/?s=google"></li>
+      <li><a href="https://kubsu.ru/?s=google">Ссылка с параметром</a></li>
      </ul>
     <p><a name="top"></a></p>
   </body>
